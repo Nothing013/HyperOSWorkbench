@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="76dp"
+    android:layout_height="104dp"
+    android:layout_marginEnd="8dp"
+    android:background="@drawable/bg_slot_pill"
+    android:clipToOutline="true"
+    android:padding="2dp">
+
+    <ImageView
+        android:id="@+id/ivThumbnail"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:scaleType="centerCrop" />
+
+    <ImageView
+        android:id="@+id/ivAppIcon"
+        android:layout_width="24dp"
+        android:layout_height="24dp"
+        android:layout_gravity="top|start"
+        android:layout_margin="6dp" />
+
+    <ImageView
+        android:id="@+id/ivPinBadge"
+        android:layout_width="16dp"
+        android:layout_height="16dp"
+        android:layout_gravity="top|end"
+        android:layout_margin="6dp"
+        android:src="@android:drawable/btn_star_big_on"
+        android:visibility="gone" />
+
+    <View
+        android:id="@+id/vActiveBorder"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:background="@drawable/bg_slot_pill"
+        android:visibility="gone" />
+
+</FrameLayout>

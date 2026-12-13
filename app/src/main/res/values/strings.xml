@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hyper Workbench</string>
+    <string name="workbench_title">Hyper Workbench</string>
+    <string name="tile_label">Workbench</string>
+    <string name="menu_switch_fullscreen">Switch to full screen</string>
+    <string name="menu_switch_layout">Switch layout</string>
+    <string name="menu_replace_app">Replace app</string>
+    <string name="menu_close_app">Close app</string>
+    <string name="menu_pin_app">Pin app</string>
+    <string name="menu_unpin_app">Unpin app</string>
+    <string name="add_app_hint">Add app to Workbench</string>
+    <string name="empty_slot_title">No apps in Workbench</string>
+    <string name="empty_slot_subtitle">Tap + to add apps and run them side by side</string>
+</resources>
